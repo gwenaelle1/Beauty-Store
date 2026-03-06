@@ -1,0 +1,196 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    background-size: cover;
+    background-position: center;
+    color: #333;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: beige;
+    padding: 0px 20px;
+    position: relative;
+    border-bottom: 3px solid beige;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    margin: 30px;
+    padding: 30px;
+}
+
+header nav ul li {
+    align-items: center;
+    margin: 0 15px;
+}
+
+header nav ul li a,
+header nav h1 {
+    text-decoration: none;
+    color: rgb(130, 66, 20);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover,
+header nav h1 a:hover {
+    color:#333;
+}
+
+/* Section */
+section{
+    align-items: center;
+    justify-content: center;
+    margin: 50px;
+    padding: 50px
+}
+section h1{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.products {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-gap: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+.images{
+    border-radius: 15px;
+    width: 220px;
+    background-color: rgb(130, 66, 20);
+    padding: 50px;
+    text-align: justify;
+    margin-top: 0px;
+    color: #333;
+    border: 3px solid #ffffff;
+    transition: transform 0.5s ease;
+}
+
+.images img{
+    width: 200px;
+    height: auto;
+}
+
+.images a{
+    text-decoration: none;
+    margin-top: 5px;
+    font-weight: 600;
+    font-size: 20px;
+    color:beige;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.images:hover {
+    background-color: #ffffff;
+    padding: 50px;
+    text-align: justify;
+    margin-top: 0px;
+    color: #333;
+    border: 3px solid rgb(130, 66, 20);
+    transform: translateY(-5px);
+}
+
+.images a:hover{
+    text-decoration: underline;
+    transform: translateX(-5px);
+    margin-top: 5px;
+    font-weight: 600;
+    font-size: 20px;
+    color:beige;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.table{
+    border-collapse: collapse;
+    width: 100%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.table th,
+.table td{
+    border: 1px solid rgb(130, 66, 20);
+    padding: 10px;
+    background-color: beige;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.table th{
+    font-weight: bold;
+}
+
+section div h1 {
+    font-size: 5rem;
+    margin-bottom: 20px;
+}
+
+section div img{
+    height: 500px ;
+}
+
+section div p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: beige;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 250px;
+}
+
+footer a {
+    margin: 0;
+    font-size: 1em;
+    text-decoration: none;
+    display: flex;
+    color: rgb(130, 66, 20);
+    text-align: center;
+}
+
+.git{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 50px;
+}
+.video{
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    width: 220px;
+    background-color: rgb(130, 66, 20);
+    padding: 50px;
+    text-align: justify;
+    color: #333;
+    border: 3px solid #ffffff;
+    transition: transform 0.5s ease; 
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-gap: 0px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;  
+    width: fit-content;
+    margin-left: 9rem;
+}
+.video div p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;  
+    font-size: 50px;
+    color: beige;
+}
